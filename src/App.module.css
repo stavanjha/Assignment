@@ -1,0 +1,21 @@
+.appShell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f7f8fc;
+  color: #1c1d23;
+}
+
+.mainContent {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  display: grid;
+  gap: 5rem;
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    gap: 3rem;
+  }
+}

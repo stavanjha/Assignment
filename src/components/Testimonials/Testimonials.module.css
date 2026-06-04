@@ -1,0 +1,78 @@
+.testimonials {
+  display: grid;
+  gap: 2rem;
+}
+
+.headerGroup {
+  display: grid;
+  gap: 1rem;
+  max-width: 680px;
+}
+
+.overline {
+  color: #4f46e5;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.headerGroup h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.reviewCard {
+  background: white;
+  border-radius: 2rem;
+  padding: 2rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reviewCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 32px 70px rgba(15, 23, 42, 0.12);
+}
+
+.reviewCard p {
+  margin: 0;
+  color: #374151;
+  line-height: 1.9;
+}
+
+.profileRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profileRow img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.profileRow strong {
+  display: block;
+  color: #111827;
+}
+
+.profileRow span {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
